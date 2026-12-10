@@ -470,7 +470,7 @@ function initChatbot() {
             
             if (action === 'call') {
                 // Redirect to call
-                window.location.href = 'tel:+18332013326';
+                window.location.href = 'tel:+18444387801';
             }
         });
     });
@@ -762,4 +762,4 @@ if (typeof module !== 'undefined' && module.exports) {
         initChatbot,
         initContactForm
     };
-}
+}
